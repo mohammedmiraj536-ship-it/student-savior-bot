@@ -22,7 +22,13 @@ export default {
         primary: {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
+          hover: "hsl(var(--primary-hover))",
         },
+        "chat-user": "hsl(var(--chat-user))",
+        "chat-user-foreground": "hsl(var(--chat-user-foreground))",
+        "chat-bot": "hsl(var(--chat-bot))",
+        "chat-bot-foreground": "hsl(var(--chat-bot-foreground))",
+        "chat-background": "hsl(var(--chat-background))",
         secondary: {
           DEFAULT: "hsl(var(--secondary))",
           foreground: "hsl(var(--secondary-foreground))",
@@ -63,6 +69,16 @@ export default {
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
       },
+      backgroundImage: {
+        "gradient-primary": "var(--gradient-primary)",
+        "gradient-campus": "var(--gradient-campus)",
+        "gradient-hero": "var(--gradient-hero)",
+      },
+      boxShadow: {
+        "chat": "var(--shadow-chat)",
+        "message": "var(--shadow-message)",
+        "soft": "var(--shadow-soft)",
+      },
       keyframes: {
         "accordion-down": {
           from: {
@@ -80,10 +96,26 @@ export default {
             height: "0",
           },
         },
+        "fade-in": {
+          from: {
+            opacity: "0",
+            transform: "translateY(10px)",
+          },
+          to: {
+            opacity: "1",
+            transform: "translateY(0)",
+          },
+        },
+        "typing": {
+          "0%, 100%": { opacity: "0.4" },
+          "50%": { opacity: "1" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "fade-in": "fade-in 0.3s ease-out",
+        "typing": "typing 1.5s ease-in-out infinite",
       },
     },
   },
